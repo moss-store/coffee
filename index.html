@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тыква — кофейня на Пятницкой</title>
+  <meta name="description" content="Кофейня «Тыква»: варим на профессиональной кофемашине из зерна высокого качества. Пряные сезонные напитки, свежая обжарка, уютное место на Пятницкой.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#top" aria-label="Тыква, на главную">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M16 7c-4.5 0-8 3.6-8 8.1 0 4.3 3.1 7.6 7.2 8.2V7Z"/>
+          <path d="M16 7c4.5 0 8 3.6 8 8.1 0 4.3-3.1 7.6-7.2 8.2V7Z"/>
+          <path d="M16 7c1.8 0 2.6 1.1 2.9 2.1"/>
+          <path d="M16 23.3V27"/>
+        </svg>
+      </span>
+      <span class="brand-text">Тыква<em>кофейня</em></span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Основная навигация">
+      <a href="#about">О нас</a>
+      <a href="#menu">Меню</a>
+      <a href="#gallery">Атмосфера</a>
+      <a href="#visit">Контакты</a>
+    </nav>
+
+    <a class="btn btn-small btn-primary" href="#visit">Забронировать</a>
+
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Открыть меню">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main id="main">
+    <span id="top"></span>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Кофейня «Тыква» · Пятницкая, 12</p>
+        <h1>Кофе,<br>который <span class="accent">согревает</span></h1>
+        <p class="lead">Варим на профессиональной кофемашине из зерна высокого качества. Классика — без компромиссов, сезонные напитки — с пряностями: корица, мускат, кардамон и имбирь.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">Смотреть меню</a>
+          <a class="btn btn-ghost" href="#visit">Как нас найти</a>
+        </div>
+        <p class="hero-note"><span>Ежедневно 8:00–22:00</span><span>бронь не нужна</span></p>
+      </div>
+
+      <div class="hero-art reveal">
+        <div class="hero-photo">
+          <img src="assets/img/hero-latte.jpg" alt="Капучино с латте-артом на деревянной стойке" width="1024" height="683">
+        </div>
+        <div class="hero-badge" aria-hidden="true">
+          <span>свежая<br>обжарка</span>
+        </div>
+        <span class="hand-note">с любовью<br>к кофе</span>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>свежая обжарка</span><i>·</i>
+        <span>профессиональная кофемашина</span><i>·</i>
+        <span>зерно высокого качества</span><i>·</i>
+        <span>пряные сезонные напитки</span><i>·</i>
+        <span>свежая обжарка</span><i>·</i>
+        <span>профессиональная кофемашина</span><i>·</i>
+        <span>зерно высокого качества</span><i>·</i>
+        <span>пряные сезонные напитки</span><i>·</i>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="about-grid">
+        <div class="about-media reveal">
+          <img src="assets/img/cafe3.jpg" alt="Уютный зал кофейни: кирпичная стена, деревянный стол и тёплый свет" width="1024" height="679" loading="lazy">
+          <div class="about-tag">
+            <strong>каждую неделю</strong>
+            <span>обжариваем небольшими партиями</span>
+          </div>
+        </div>
+
+        <div class="about-copy reveal">
+          <p class="eyebrow">01 — О кофейне</p>
+          <h2>Маленькая кофейня<br>с большим вниманием к кофе</h2>
+          <p class="muted">Мы не гонимся за десятком сортов — нам важно, чтобы каждая чашка была стабильно вкусной. Настраиваем помол, держим температуру и следим за свежестью зерна.</p>
+          <p class="muted">Пряности смешиваем сами: корица, мускат, кардамон и имбирь — чтобы сезонные напитки были тёплыми, а не приторными.</p>
+
+          <ul class="features">
+            <li>
+              <span class="feature-num">01</span>
+              <div><strong>Профессиональная кофемашина</strong><span>стабильная экстракция и правильное молоко</span></div>
+            </li>
+            <li>
+              <span class="feature-num">02</span>
+              <div><strong>Зерно высокого качества</strong><span>свежая обжарка, понятные вкусы без горечи</span></div>
+            </li>
+            <li>
+              <span class="feature-num">03</span>
+              <div><strong>Свои пряные смеси</strong><span>корица, мускат, кардамон, имбирь</span></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="section menu-section" id="menu">
+      <div class="section-head reveal">
+        <p class="eyebrow">02 — Меню</p>
+        <h2>Что пьём сегодня</h2>
+        <p class="section-lead">Классика на каждый день и сезонные напитки с пряностями. Всё готовим на профессиональной кофемашине.</p>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-column reveal">
+          <h3>Кофе</h3>
+          <ul class="menu-list">
+            <li><span>Эспрессо</span><i></i><b>180 ₽</b></li>
+            <li><span>Американо</span><i></i><b>200 ₽</b></li>
+            <li><span>Капучино</span><i></i><b>260 ₽</b></li>
+            <li><span>Флэт уайт</span><i></i><b>280 ₽</b></li>
+            <li><span>Латте</span><i></i><b>280 ₽</b></li>
+            <li><span>Раф ванильный</span><i></i><b>300 ₽</b></li>
+            <li><span>Фильтр</span><i></i><b>250 ₽</b></li>
+            <li class="signature"><span>Пряный тыквенный латте <em>хит</em></span><i></i><b>320 ₽</b></li>
+          </ul>
+        </div>
+
+        <div class="menu-column reveal">
+          <h3>Не кофе</h3>
+          <ul class="menu-list">
+            <li><span>Какао</span><i></i><b>240 ₽</b></li>
+            <li><span>Матча-латте</span><i></i><b>300 ₽</b></li>
+            <li><span>Облепиховый чай</span><i></i><b>220 ₽</b></li>
+            <li><span>Пряный лимонад</span><i></i><b>250 ₽</b></li>
+          </ul>
+
+          <div class="signature-card">
+            <img src="assets/img/cappuccino-2.jpg" alt="Капучино крупным планом" width="1024" height="683" loading="lazy">
+            <div class="signature-body">
+              <span class="hand">осенний хит</span>
+              <h4>Пряный тыквенный латте</h4>
+              <p>Тыква, корица и мускат. Тёплый, но не приторный — как плед в дождливый день.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section" id="gallery">
+      <div class="section-head reveal">
+        <p class="eyebrow">03 — Атмосфера</p>
+        <h2>Тёплый свет и запах кофе</h2>
+      </div>
+
+      <div class="gallery">
+        <figure class="gallery-item reveal">
+          <img src="assets/img/hero-latte.jpg" alt="Латте-арт на деревянной стойке" width="1024" height="683" loading="lazy">
+          <figcaption>латте-арт на стойке</figcaption>
+        </figure>
+        <figure class="gallery-item reveal">
+          <img src="assets/img/beans.jpg" alt="Свежеобжаренные кофейные зёрна" width="1024" height="739" loading="lazy">
+          <figcaption>зерно свежей обжарки</figcaption>
+        </figure>
+        <figure class="gallery-item reveal">
+          <img src="assets/img/cafe3.jpg" alt="Уголок кофейни у окна" width="1024" height="679" loading="lazy">
+          <figcaption>уголок у окна</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- VISIT -->
+    <section class="section" id="visit">
+      <div class="visit-card reveal">
+        <div class="visit-copy">
+          <p class="eyebrow light">04 — Контакты</p>
+          <h2>Заходите на кофе</h2>
+          <p class="visit-lead">Мы на Пятницкой, в двух минутах от метро. Бронь не нужна — просто приходите: место найдётся и для встречи, и для ноутбука.</p>
+
+          <dl class="visit-info">
+            <div><dt>Адрес</dt><dd>Москва, Пятницкая, 12</dd></div>
+            <div><dt>Часы</dt><dd>Ежедневно 8:00–22:00</dd></div>
+            <div><dt>Связь</dt><dd>Telegram · <a href="https://t.me/justnormallyc" target="_blank" rel="noopener">@justnormallyc</a></dd></div>
+          </dl>
+
+          <button class="btn btn-primary" id="book" type="button">Забронировать столик</button>
+          <p class="visit-note">Демо-сайт: бронирование не подключено.</p>
+        </div>
+
+        <div class="visit-map" aria-hidden="true">
+          <div class="map-grid"></div>
+          <span class="map-pin"></span>
+          <span class="map-label">Пятницкая, 12</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="brand" href="#top" aria-label="Тыква, наверх">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M16 7c-4.5 0-8 3.6-8 8.1 0 4.3 3.1 7.6 7.2 8.2V7Z"/>
+            <path d="M16 7c4.5 0 8 3.6 8 8.1 0 4.3-3.1 7.6-7.2 8.2V7Z"/>
+            <path d="M16 7c1.8 0 2.6 1.1 2.9 2.1"/>
+            <path d="M16 23.3V27"/>
+          </svg>
+        </span>
+        <span class="brand-text">Тыква<em>кофейня</em></span>
+      </a>
+
+      <p class="footer-note">Демо-проект для портфолио. Кофейня, адрес и цены вымышлены. Фотографии — CC0.</p>
+
+      <p class="footer-credit">Сайт сделал <a href="https://moss-store.github.io/portfolio/" target="_blank" rel="noopener">Matthew Web</a></p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
